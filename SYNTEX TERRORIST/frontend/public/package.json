@@ -1,0 +1,32 @@
+{
+    "name": "syntex-terrorist",
+    "version": "1.0.0",
+    "description": "Futuristic AI-powered web application with gesture and voice control",
+    "scripts": {
+      "dev": "next dev",
+      "build": "next build",
+      "start": "next start",
+      "lint": "next lint"
+    },
+    "dependencies": {
+      "next": "^13.0.0",
+      "react": "^18.2.0",
+      "react-dom": "^18.2.0",
+      "three": "^0.152.2",
+      "@react-three/fiber": "^8.13.5",
+      "@react-three/drei": "^9.74.2",
+      "@mediapipe/hands": "^0.4.1646424915",
+      "@mediapipe/pose": "^0.5.1635988162",
+      "@mediapipe/camera_utils": "^0.3.1640029074",
+      "axios": "^1.4.0",
+      "gsap": "^3.11.4",
+      "framer-motion": "^10.12.16",
+      "tailwindcss": "^3.3.2",
+      "autoprefixer": "^10.4.14",
+      "postcss": "^8.4.24"
+    },
+    "devDependencies": {
+      "eslint": "^8.42.0",
+      "eslint-config-next": "^13.4.4"
+    }
+  }
